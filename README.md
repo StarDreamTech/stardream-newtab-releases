@@ -1,2 +1,30 @@
-# stardream-newtab-releases
-星梦启航官方新标签页扩展下载 · 适用于 Chrome 和 Edge
+# 星梦启航 · 新标签页
+
+[下载最新版 ZIP](https://github.com/StarDreamTech/stardream-newtab-releases/releases/latest/download/stardream-newtab.zip) · [发布记录与校验值](https://github.com/StarDreamTech/stardream-newtab-releases/releases) · [官网备用下载](https://stardreamfly.com/downloads/stardream-newtab.zip) · [隐私说明](https://stardreamfly.com/newtab-privacy.html)
+
+适用于 Chrome 和 Microsoft Edge。可在简洁搜索、导航和科技热榜间切换，自动记住上次选择。右上角可切换白天与夜晚，打开「页面设置」可以跟随系统，选择静态简洁、星梦山谷或环星漫游。
+
+![星梦山谷的晨光与星夜](./preview.jpg)
+
+## 安装与更新
+
+1. 下载 **stardream-newtab.zip**，解压到长期保留的文件夹。GitHub 自动生成的 Source code 文件只包含下载说明。
+2. 在地址栏打开 `chrome://extensions` 或 `edge://extensions`，开启开发者模式。
+3. 点「加载已解压的扩展程序」，选中含 `manifest.json` 的目录。打开新标签页，如浏览器询问，选择保留更改。
+
+从 v1.2.0 起，打开新标签页时每天最多自动检查一次 GitHub 版本，设置里也能手动检查。更新时把新版文件覆盖到原目录，再到扩展管理页点「重新加载」。请保留原安装路径，卸载或更换目录可能导致本地收藏和偏好丢失。解压版不会自行替换程序。
+
+## macOS 上使用 Homebrew
+
+```sh
+brew install --cask stardreamtech/tap/stardream-newtab
+```
+
+按上面的第 2、3 步加载 `~/Library/Application Support/StarDream NewTab`。在选择文件夹窗口按 Command + Shift + G 可粘贴路径。以后执行下面的命令更新文件，再到浏览器的扩展管理页点「重新加载」。
+
+```sh
+brew update
+brew upgrade --cask stardreamtech/tap/stardream-newtab
+```
+
+[星梦启航](https://stardreamfly.com/) · [反馈问题](https://github.com/StarDreamTech/stardream-newtab-releases/issues) · [星梦山谷插画来源](https://github.com/StarDreamTech/stardream-antigravity-theme)
