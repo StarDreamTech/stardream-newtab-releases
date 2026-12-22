@@ -17,8 +17,11 @@
 ## macOS 上使用 Homebrew
 
 ```sh
+brew trust --cask stardreamtech/tap/stardream-newtab
 brew install --cask stardreamtech/tap/stardream-newtab
 ```
+
+旧版 Homebrew 如无 `trust` 命令，直接执行第二行即可。
 
 按上面的第 2、3 步加载 `~/Library/Application Support/StarDream NewTab`。在选择文件夹窗口按 Command + Shift + G 可粘贴路径。以后执行下面的命令更新文件，再到浏览器的扩展管理页点「重新加载」。
 
