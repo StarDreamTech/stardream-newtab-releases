@@ -2,7 +2,9 @@
 
 [下载最新版 ZIP](https://github.com/StarDreamTech/stardream-newtab-releases/releases/latest/download/stardream-newtab.zip) · [发布记录与校验值](https://github.com/StarDreamTech/stardream-newtab-releases/releases) · [官网备用下载](https://stardreamfly.com/downloads/stardream-newtab.zip) · [隐私说明](https://stardreamfly.com/newtab-privacy.html)
 
-适用于 Chrome 和 Microsoft Edge。可在简洁搜索、导航和科技热榜间切换，自动记住上次选择。右上角可切换白天与夜晚，打开「页面设置」可以跟随系统，选择静态简洁、星梦山谷或环星漫游。
+适用于 Chrome 和 Microsoft Edge。可在简洁搜索、导航和科技热榜间切换，自动记住上次选择。顶部居中工具栏可切换白天与夜晚，打开「页面设置」可以跟随系统，选择静态简洁、星梦山谷或环星漫游。
+
+在同一个浏览器配置文件登录 [星梦启航](https://stardreamfly.com/?mode=simple&newtab=login)，打开新标签页即可使用主站的收藏、图标和收藏夹。点击导航卡片的星标会更新主站。选择「仅用本地」可以回到此前的快捷方式，清除账号收藏缓存并暂停同步。
 
 ![星梦山谷的晨光与星夜](./preview.jpg)
 
