@@ -2,7 +2,7 @@
 
 [下载最新版 ZIP](https://github.com/StarDreamTech/stardream-newtab-releases/releases/latest/download/stardream-newtab.zip) · [发布记录与校验值](https://github.com/StarDreamTech/stardream-newtab-releases/releases) · [官网备用下载](https://stardreamfly.com/downloads/stardream-newtab.zip) · [隐私说明](https://stardreamfly.com/newtab-privacy.html)
 
-适用于 Chrome 和 Microsoft Edge。可在简洁搜索、导航和科技热榜间切换，自动记住上次选择。顶部居中工具栏可切换白天与夜晚，打开「页面设置」可以跟随系统，选择静态简洁、星梦山谷或环星漫游。
+适用于 Chrome 和 Microsoft Edge。可在简洁搜索、导航和科技热榜间切换，自动记住上次选择。点击顶部模式按钮可以切换模式、明暗外观，或进入「页面设置」「主题工坊」。
 
 在同一个浏览器配置文件登录 [星梦启航](https://stardreamfly.com/?mode=simple&newtab=login)，打开新标签页即可使用主站的收藏、图标和收藏夹。点击导航卡片的星标会更新主站。选择「仅用本地」可以回到此前的快捷方式，清除账号收藏缓存并暂停同步。
 
@@ -10,7 +10,9 @@
 
 ## 主题工坊
 
-打开「页面设置 → 主题工坊」，选模板调整外观和插槽，或在「AI 导入」复制提示词，粘贴生成的 JSON 预览。点「应用主题」保存在本机。主站和插件各自缓存，可用同一个链接分别导入。
+[星夜回旋](https://stardreamfly.com/#theme=starry) · [向日葵](https://stardreamfly.com/#theme=sunflowers) · [极光湖畔](https://stardreamfly.com/#theme=aurora) · [琉璃花园](https://stardreamfly.com/#theme=prism)
+
+点击上方模式按钮进入「主题工坊」，选模板调整外观和插槽，或在「AI 导入」复制提示词，粘贴生成的 JSON 预览。点「应用主题」保存在本机。主站和插件各自缓存，可用同一个链接分别导入。
 
 「复制快照链接」固定当前设计。登录后可发布主题，原作者可以更新同一链接。接收者勾选「跟随更新」并应用后，可见页面订阅版本通知，按需获取新版。主题仅支持指定样式和内置组件。链接包含主题名和短句，请勿填写隐私信息。
 
