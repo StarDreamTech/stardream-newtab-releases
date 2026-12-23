@@ -10,11 +10,11 @@
 
 ## 主题工坊
 
-[星夜回旋](https://stardreamfly.com/#theme=starry) · [向日葵](https://stardreamfly.com/#theme=sunflowers) · [星梦山谷](https://stardreamfly.com/#theme=valley) · [环星漫游](https://stardreamfly.com/#theme=orbit) · [极光湖畔](https://stardreamfly.com/#theme=aurora) · [琉璃花园](https://stardreamfly.com/#theme=prism)
+[原始纯白](https://stardreamfly.com/#theme=plain) · [星夜回旋](https://stardreamfly.com/#theme=starry) · [向日葵](https://stardreamfly.com/#theme=sunflowers) · [星梦山谷](https://stardreamfly.com/#theme=valley) · [环星漫游](https://stardreamfly.com/#theme=orbit) · [极光湖畔](https://stardreamfly.com/#theme=aurora) · [琉璃花园](https://stardreamfly.com/#theme=prism)
 
 星夜与向日葵采用梵高的公有领域画作，配合 SVG 绘制流动的星云、闪烁的灯火、花瓣光影与飘落的花瓣。画作随插件安装，可离线使用。开启系统的「减少动态效果」后，两幅画保持静止。页面设置中的「首页背景」会保留全部场景，已使用工坊主题时可预览新背景再应用。
 
-点击上方模式按钮进入「主题工坊」，选模板调整外观和插槽，或在「AI 创作」复制提示词，粘贴生成的 JSON 或 SVG 源码预览。点「应用主题」保存在本机。主站和插件各自缓存，可用同一个链接分别导入。
+点击上方模式按钮进入「主题工坊」，选模板调整外观和插槽，或在「AI 创作」复制提示词，粘贴生成的 JSON 或 SVG 源码预览。选择「原始纯白」可使用无动效、无插槽的纯色背景，深色模式下为暗底。点击弹窗外可取消预览。点「应用主题」保存在本机。主站和插件各自缓存，可用同一个链接分别导入。
 
 [上传自己的主题](https://stardreamfly.com/#theme-upload) · [下载示例文件](https://raw.githubusercontent.com/StarDreamTech/stardream-newtab-releases/main/StarDream-example.json)
 
