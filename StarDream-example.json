@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "name": "月落星河",
+  "accent": "#7851ac",
+  "scene": "orbit",
+  "radius": 24,
+  "gap": 16,
+  "opacity": 94,
+  "font": "serif",
+  "width": 624,
+  "top": "clock",
+  "below": "line",
+  "line": "抬头看看，星光正好。"
+}
