@@ -22,7 +22,9 @@
 
 [邀请朋友参与 AI 创作](https://stardreamfly.com/#theme-ai) · [月落星湖动态主题示例](https://raw.githubusercontent.com/StarDreamTech/stardream-newtab-releases/main/StarDream-moonlake.json)
 
-在「AI 创作」里填入画面想法，复制提示词交给自己常用的 AI。也可以直接复制邀请文案、复制或保存带二维码的邀请图。邀请只包含公开创作入口。
+在「AI 创作」里填入画面想法，复制提示词交给自己常用的 AI。也可复制邀请文案或保存带网址的邀请图。
+
+工坊顶部的「复制链接」可以直接发给朋友。网址会定位到[外观](https://stardreamfly.com/#theme-studio)、[插槽](https://stardreamfly.com/#theme-slots)、[AI 创作](https://stardreamfly.com/#theme-ai)、[导入](https://stardreamfly.com/#theme-upload)或[分享](https://stardreamfly.com/#theme-share)。从插件复制的也是主站网址。本地未发布的修改不会自动写入链接。
 
 「复制快照链接」固定当前设计。登录后可发布主题，原作者可以更新同一链接。接收者勾选「跟随更新」并应用后，可见页面订阅版本通知，按需获取新版。主题不支持脚本、外部资源、HTML 和内嵌图片。链接包含主题名、短句和画作源码，请勿填写隐私信息。
 
