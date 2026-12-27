@@ -8,6 +8,14 @@
 
 ![新标签页的青绿罗盘与简洁搜索界面](./preview.jpg)
 
+## 组件桌面
+
+点击当前模式，切到「桌面」，在「添加组件 → 工具组件」选尺寸并添加。可选 JSON 整理、时间戳、URL、Base64、文本整理、Markdown 转图片、星笺的星码卡。进入「编辑桌面」可拖动、调整尺寸、添加分组。主站与插件可以通过「编辑桌面 → 备份/重置」手动导出和导入布局，导入会替换当前桌面。备份含便签、待办和快捷网址，请自行保管。
+
+「主题工坊 → 外观」可以给主题搭配已有桌面，或另建开发工具、写作台、读资讯。默认只更换外观。主题与桌面的关联仅保存在本机，主题分享、更新不会传递个人桌面。重复应用复用已有桌面。
+
+工具输入只在当前页面内存中，切换分组、离开桌面或刷新即清空。工具组件按需加载，PNG 绘制代码在点击导出时才加载。天气组件按城市坐标向 Open-Meteo 获取预报，手动搜索城市时向该服务发送地名。星梦脉冲用当前页临时编号查询在线人数。扩展没有新增浏览器权限。
+
 ## 主题工坊
 
 [原始纯白](https://stardreamfly.com/#theme=plain) · [星夜回旋](https://stardreamfly.com/#theme=starry) · [向日葵](https://stardreamfly.com/#theme=sunflowers) · [星梦山谷](https://stardreamfly.com/#theme=valley) · [环星漫游](https://stardreamfly.com/#theme=orbit) · [极光湖畔](https://stardreamfly.com/#theme=aurora) · [琉璃花园](https://stardreamfly.com/#theme=prism)
